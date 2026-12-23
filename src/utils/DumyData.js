@@ -1,82 +1,130 @@
 
-const arr = [
+let arr = [
     {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹250"
+        offer:{
+            min:20,
+            max:40
+        },
+        price:"250"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹550"
+         offer:{
+            min:30,
+            max:40
+        },
+        price:"550"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹2500"
+          offer:{
+            min:50,
+            max:60
+        },
+        price:"2500"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹259"
+          offer:{
+            min:50,
+            max:70
+        },
+        price:"259"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹2580"
+          offer:{
+            min:60,
+            max:70
+        },
+        price:"2580"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹2500"
+          offer:{
+            min:50,
+            max:55
+        },
+        price:"2500"
     }, {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹50"
+        offer:{
+            min:30,
+            max:46
+        },
+        price:"50"
     }, {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹2000"
+         offer:{
+            min:10,
+            max:40
+        },
+        price:"2000"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹200"
+         offer:{
+            min:10,
+            max:30
+        },
+        price:"200"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹2750"
+         offer:{
+            min:10,
+            max:15
+        },
+        price:"2750"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹750"
+         offer:{
+            min:5,
+            max:10
+        },
+        price:"750"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹950"
+     offer:{
+            min:30,
+            max:49
+        },
+        price:"950"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹8950"
+       offer:{
+            min:30,
+            max:33
+        },
+        price:"8950"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹9050"
+          offer:{
+            min:10,
+            max:15
+        },
+        price:"9050"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹650"
+         offer:{
+            min:10,
+            max:17
+        },
+        price:"650"
     },
      {
         category:"Ethic Wear",
-        offer:"50-80% OFF",
-        price:"₹6450"
+          offer:{
+            min:10,
+            max:19
+        },
+         price:"650"
     },
 ]
 

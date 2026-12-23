@@ -7,8 +7,8 @@ export default function Cards(props){
        </div>
         <div className="lowercard" >
             <h2>{props.category}</h2>
-            <h2 style={{fontSize:"30px"}}> {props.offer}</h2>
-            <h2>{props.price}</h2>
+            <h2 style={{fontSize:"30px"}}> {props.offer.min}-{props.offer.max}% OFF</h2>
+            <h2>₹{props.price}</h2>
         </div>
 
         </div>

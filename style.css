@@ -38,14 +38,17 @@
     border: 5px solid grey;
 }
 .allcards{
-   background-color: aliceblue;
     display: flex;
     flex-wrap: wrap;
     gap:10px;
     justify-content: center;
+
+
+}
+.bodypart{
+   background-color: aliceblue;
     padding-top:120px;
     padding-bottom:20px;
-
 }
 .lowercard{
     text-align: center;
@@ -55,4 +58,10 @@
 .footerpart{
     background-color: antiquewhite;
    padding: 20px;
+}
+.sortbutton{
+    color: black;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    padding: 2px;
 }
